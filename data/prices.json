@@ -89,8 +89,8 @@
     "min": 15.49,
     "max": 15.49
    },
-   "checkedAt": "2026-12-11",
-   "stale": true
+   "checkedAt": "2026-12-14",
+   "stale": false
   },
   {
    "brand": "D-Charge",
@@ -233,8 +233,8 @@
     "min": 13.9,
     "max": 13.9
    },
-   "checkedAt": "2026-12-13",
-   "stale": true
+   "checkedAt": "2026-12-14",
+   "stale": false
   },
   {
    "brand": "i-şarj",
@@ -270,7 +270,7 @@
     "max": 12.5
    },
    "checkedAt": "2026-12-14",
-   "stale": false
+   "stale": true
   },
   {
    "brand": "ŞARJON",
@@ -287,8 +287,8 @@
     "min": 11.99,
     "max": 13.99
    },
-   "checkedAt": "2026-12-13",
-   "stale": true
+   "checkedAt": "2026-12-14",
+   "stale": false
   },
   {
    "brand": "LUMİCLE",
@@ -323,8 +323,8 @@
     "min": 13.49,
     "max": 13.49
    },
-   "checkedAt": "2026-12-13",
-   "stale": true
+   "checkedAt": "2026-12-14",
+   "stale": false
   },
   {
    "brand": "efish",
@@ -377,8 +377,8 @@
     "min": 15.49,
     "max": 15.49
    },
-   "checkedAt": "2026-12-13",
-   "stale": true
+   "checkedAt": "2026-12-14",
+   "stale": false
   },
   {
    "brand": "varr TM",
