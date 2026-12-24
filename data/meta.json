@@ -1,9 +1,9 @@
 {
   "v": 1,
   "source": "EPDK Şarj@TR (apigateway.epdk.gov.tr/sarjIstasyonlari)",
-  "generatedAt": "2026-12-24T10:14:09+00:00",
-  "checkedAt": "2026-12-24T10:14:09+00:00",
-  "version": "1f7c0ceabdf2",
-  "stationCount": 17428,
-  "publicStationCount": 13331
+  "generatedAt": "2026-12-24T20:42:06+00:00",
+  "checkedAt": "2026-12-24T20:42:06+00:00",
+  "version": "4a6077428935",
+  "stationCount": 17438,
+  "publicStationCount": 13337
 }

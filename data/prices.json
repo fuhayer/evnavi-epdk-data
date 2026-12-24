@@ -234,7 +234,7 @@
     "max": 13.9
    },
    "checkedAt": "2026-12-24",
-   "stale": false
+   "stale": true
   },
   {
    "brand": "i-şarj",
@@ -324,7 +324,7 @@
     "max": 13.49
    },
    "checkedAt": "2026-12-24",
-   "stale": false
+   "stale": true
   },
   {
    "brand": "efish",
@@ -378,7 +378,7 @@
     "max": 15.49
    },
    "checkedAt": "2026-12-24",
-   "stale": false
+   "stale": true
   },
   {
    "brand": "varr TM",
