@@ -492,7 +492,7 @@
     "max": 7.95
    },
    "dc": null,
-   "checkedAt": "2027-01-01",
+   "checkedAt": "2027-01-02",
    "stale": false,
    "sourceKind": "aggregator",
    "via": "sarjharitasi.tr"
@@ -952,7 +952,7 @@
     "min": 10.0,
     "max": 10.0
    },
-   "checkedAt": "2027-01-01",
+   "checkedAt": "2027-01-02",
    "stale": false,
    "sourceKind": "aggregator",
    "via": "sarjharitasi.tr"
@@ -1432,7 +1432,7 @@
     "min": 13.73,
     "max": 13.73
    },
-   "checkedAt": "2027-01-01",
+   "checkedAt": "2027-01-02",
    "stale": false,
    "sourceKind": "aggregator",
    "via": "sarjharitasi.tr"
@@ -2212,7 +2212,7 @@
     "min": 12.75,
     "max": 12.75
    },
-   "checkedAt": "2027-01-01",
+   "checkedAt": "2027-01-02",
    "stale": false,
    "sourceKind": "aggregator",
    "via": "sarjharitasi.tr"
@@ -2432,7 +2432,7 @@
     "min": 13.99,
     "max": 13.99
    },
-   "checkedAt": "2027-01-01",
+   "checkedAt": "2027-01-02",
    "stale": false,
    "sourceKind": "aggregator",
    "via": "sarjharitasi.tr"
@@ -2739,20 +2739,20 @@
    "brandKey": "WATMOBILITE",
    "operatorName": "WAT MOBİLİTE ÇÖZÜMLERİ TEKNOLOJİ VE TİCARET ANONİM ŞİRKETİ",
    "operatorKey": "WATMOBILITECOZUMLERITEKNOLOJIVETICARETANONIMSIRKETI",
-   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/wat-mobilite",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
    "note": null,
    "ac": {
-    "min": 9.99,
+    "min": 10.99,
     "max": 10.99
    },
    "dc": {
-    "min": 11.99,
+    "min": 14.49,
     "max": 14.49
    },
-   "checkedAt": "2027-01-01",
+   "checkedAt": "2027-01-02",
    "stale": false,
    "sourceKind": "aggregator",
-   "via": "sarjfiyatlari.com.tr"
+   "via": "sarjharitasi.tr"
   },
   {
    "brand": "WATTARYA",
