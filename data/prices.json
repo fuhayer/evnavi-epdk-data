@@ -3,7 +3,7 @@
  "currency": "TRY",
  "unit": "kWh",
  "vatIncluded": true,
- "source": "Operatörlerin resmi web siteleri",
+ "source": "Operatörlerin resmi web siteleri; okunamayanlar sarjharitasi.tr / sarjfiyatlari.com.tr",
  "operators": [
   {
    "brand": "zes",
@@ -295,7 +295,7 @@
    "brandKey": "SARJMATIK",
    "operatorName": "ŞARJMATİK ENERJİ BİLİŞİM LİMİTED ŞİRKETİ",
    "operatorKey": "SARJMATIKENERJIBILISIMLIMITEDSIRKETI",
-   "source": "https://sarjmatik.com.tr/ChargingPrices/",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
    "note": null,
    "ac": {
     "min": 9.99,
@@ -305,33 +305,37 @@
     "min": 12.5,
     "max": 12.5
    },
-   "checkedAt": "2026-12-25",
-   "stale": true
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
   },
   {
    "brand": "ŞARJON",
    "brandKey": "SARJON",
    "operatorName": "ŞARJON YENİLENEBİLİR ENERJİ VE ELEKTRİKLİ ARAÇ ŞARJ SİSTEMLERİ TİCARET ANONİM ŞİRKETİ",
    "operatorKey": "SARJONYENILENEBILIRENERJIVEELEKTRIKLIARACSARJSISTEMLERITICARETANONIMSIRKETI",
-   "source": "https://sarjon.com.tr/fiyatlar/",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
    "note": "DC fiyatı istasyonun gücüne göre değişir.",
    "ac": {
     "min": 10.99,
     "max": 10.99
    },
    "dc": {
-    "min": 11.99,
+    "min": 13.99,
     "max": 13.99
    },
-   "checkedAt": "2027-01-01",
-   "stale": true
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
   },
   {
    "brand": "LUMİCLE",
    "brandKey": "LUMICLE",
    "operatorName": "LUMHOUSE ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
    "operatorKey": "LUMHOUSEENERJISANAYIVETICARETANONIMSIRKETI",
-   "source": "https://lumicle.com.tr",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
    "note": null,
    "ac": {
     "min": 9.99,
@@ -341,8 +345,10 @@
     "min": 13.49,
     "max": 13.49
    },
-   "checkedAt": "2026-12-04",
-   "stale": true
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
   },
   {
    "brand": "TORA",
@@ -385,7 +391,7 @@
    "brandKey": "ADZE",
    "operatorName": "ALFAMET ENERJİ VE ŞARJ TEKNOLOJİLERİ ANONİM ŞİRKETİ",
    "operatorKey": "ALFAMETENERJIVESARJTEKNOLOJILERIANONIMSIRKETI",
-   "source": "https://www.adze.com/tr/fiyat-tarifesi",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
    "note": null,
    "ac": {
     "min": 9.4,
@@ -395,8 +401,10 @@
     "min": 13.4,
     "max": 13.4
    },
-   "checkedAt": "2026-12-10",
-   "stale": true
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
   },
   {
    "brand": "tunçmatik",
@@ -451,6 +459,2340 @@
    },
    "checkedAt": "2027-01-02",
    "stale": false
+  },
+  {
+   "brand": "360ENERJI",
+   "brandKey": "360ENERJI",
+   "operatorName": "360 ENERJİ ANONİM ŞİRKETİ",
+   "operatorKey": "360ENERJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 12.49,
+    "max": 12.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "3A",
+   "brandKey": "3A",
+   "operatorName": "MAS SINAİ VE TİCARİ YATIRIMLAR ANONİM ŞİRKETİ",
+   "operatorKey": "MASSINAIVETICARIYATIRIMLARANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 7.95,
+    "max": 7.95
+   },
+   "dc": null,
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "5SARJ",
+   "brandKey": "5SARJ",
+   "operatorName": "BORENCO ŞARJ TEKNOLOJİ YATIRIMLARI TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "BORENCOSARJTEKNOLOJIYATIRIMLARITICARETANONIMSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/5-sarj-borusan-enbw",
+   "note": null,
+   "ac": {
+    "min": 8.99,
+    "max": 8.99
+   },
+   "dc": {
+    "min": 15.9,
+    "max": 15.9
+   },
+   "checkedAt": "2026-12-19",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "AARCONA",
+   "brandKey": "AARCONA",
+   "operatorName": "ARCONA TEKNOLOJİ ANONİM ŞİRKETİ",
+   "operatorKey": "ARCONATEKNOLOJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 12.95,
+    "max": 12.95
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ACROBAT",
+   "brandKey": "ACROBAT",
+   "operatorName": "KARKIN ENERJİ TİCARET VE SANAYİ LİMİTED ŞİRKETİ",
+   "operatorKey": "KARKINENERJITICARETVESANAYILIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.0,
+    "max": 9.0
+   },
+   "dc": {
+    "min": 11.0,
+    "max": 11.0
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ACROPOL",
+   "brandKey": "ACROPOL",
+   "operatorName": "GREENLEAF YENİLENEBİLİR ENERJİ SİSTEMLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "GREENLEAFYENILENEBILIRENERJISISTEMLERISANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 11.21,
+    "max": 11.21
+   },
+   "dc": {
+    "min": 13.88,
+    "max": 13.88
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "AKTIFSARJ",
+   "brandKey": "AKTIFSARJ",
+   "operatorName": "BAŞARI GLOBAL SAVUNMA SANAYİ TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "BASARIGLOBALSAVUNMASANAYITEKNOLOJILERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.8,
+    "max": 9.8
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "AOSTECHNOLOGY",
+   "brandKey": "AOSTECHNOLOGY",
+   "operatorName": "AYHAN TEKNOLOJİ VE OTOMASYON ÇÖZÜMLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "AYHANTEKNOLOJIVEOTOMASYONCOZUMLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.9,
+    "max": 10.9
+   },
+   "dc": {
+    "min": 14.9,
+    "max": 14.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ARARMAKSISARVERDEPUNTO",
+   "brandKey": "ARARMAKSISARVERDEPUNTO",
+   "operatorName": "VERDEPUNTO ENERJİ SİSTEMLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "VERDEPUNTOENERJISISTEMLERISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 12.49,
+    "max": 12.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ARSIMA",
+   "brandKey": "ARSIMA",
+   "operatorName": "ARSİMA YENİLENEBİLİR ENERJİ ANONİM ŞİRKETİ",
+   "operatorKey": "ARSIMAYENILENEBILIRENERJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 13.99,
+    "max": 13.99
+   },
+   "dc": {
+    "min": 14.99,
+    "max": 14.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ASPLUS",
+   "brandKey": "ASPLUS",
+   "operatorName": "ASPLUS ŞARJ İSTASYONLARI İŞLETMELERİ ANONİM ŞİRKETİ",
+   "operatorKey": "ASPLUSSARJISTASYONLARIISLETMELERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 13.9,
+    "max": 13.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ASTORSARJ",
+   "brandKey": "ASTORSARJ",
+   "operatorName": "ASTOR ŞARJ ANONİM ŞİRKETİ",
+   "operatorKey": "ASTORSARJANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.89,
+    "max": 9.89
+   },
+   "dc": {
+    "min": 12.49,
+    "max": 12.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "AUTOVOLT",
+   "brandKey": "AUTOVOLT",
+   "operatorName": "AUTOVOLT ENERJİ TEKNOLOJİ SİSTEMLERİ İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "AUTOVOLTENERJITEKNOLOJISISTEMLERIITHALATIHRACATSANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.49,
+    "max": 12.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "AVRUPASARJ",
+   "brandKey": "AVRUPASARJ",
+   "operatorName": "AVEL ENERJİ ÜRETİM ANONİM ŞİRKETİ",
+   "operatorKey": "AVELENERJIURETIMANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.99,
+    "max": 8.99
+   },
+   "dc": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "BCHARGE",
+   "brandKey": "BCHARGE",
+   "operatorName": "CHARGE LABORATORY MOBİLİTY TEKNOLOJİ ANONİM ŞİRKETİ",
+   "operatorKey": "CHARGELABORATORYMOBILITYTEKNOLOJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.5,
+    "max": 9.5
+   },
+   "dc": {
+    "min": 11.9,
+    "max": 11.9
+   },
+   "checkedAt": "2026-10-08",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "BFORCE",
+   "brandKey": "BFORCE",
+   "operatorName": "BAŞER OTOMOTİV PETROL İNŞAAT KİRALAMA ANONİM ŞİRKETİ",
+   "operatorKey": "BASEROTOMOTIVPETROLINSAATKIRALAMAANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.9,
+    "max": 10.9
+   },
+   "dc": {
+    "min": 13.9,
+    "max": 13.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "BIOGREEN",
+   "brandKey": "BIOGREEN",
+   "operatorName": "ENAY ENERJİ GIDA ANONİM ŞİRKETİ",
+   "operatorKey": "ENAYENERJIGIDAANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "BLADECO",
+   "brandKey": "BLADECO",
+   "operatorName": "BLADECO ALÜMİNYUM SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "BLADECOALUMINYUMSANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.98,
+    "max": 9.98
+   },
+   "dc": {
+    "min": 12.98,
+    "max": 12.98
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "BOLGEMMOBILITE",
+   "brandKey": "BOLGEMMOBILITE",
+   "operatorName": "BÖLGEM MÜHENDİSLİK İNŞAAT ELEKTRİK MAKİNE SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "BOLGEMMUHENDISLIKINSAATELEKTRIKMAKINESANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.59,
+    "max": 9.59
+   },
+   "dc": {
+    "min": 12.39,
+    "max": 12.39
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "CARBONAGE",
+   "brandKey": "CARBONAGE",
+   "operatorName": "SPUR ENERJİ YATIRIMLARI SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "SPURENERJIYATIRIMLARISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 15.49,
+    "max": 15.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "CAVALIER",
+   "brandKey": "CAVALIER",
+   "operatorName": "FOKS ENERJİ ANONİM ŞİRKETİ",
+   "operatorKey": "FOKSENERJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "dc": {
+    "min": 15.9,
+    "max": 15.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "CELIKLERENERJI",
+   "brandKey": "CELIKLERENERJI",
+   "operatorName": "ÇELİKLER GLOBAL ENERJİ ŞARJ SİSTEMLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "CELIKLERGLOBALENERJISARJSISTEMLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.99,
+    "max": 12.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "CHARGINGVEHICLESCV",
+   "brandKey": "CHARGINGVEHICLESCV",
+   "operatorName": "CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ ANONİM ŞİRKETİ",
+   "operatorKey": "CWENERJIMUHENDISLIKTICARETVESANAYIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 13.49,
+    "max": 13.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "CHECKPOINT",
+   "brandKey": "CHECKPOINT",
+   "operatorName": "CHECKPOİNT ŞARJ İSTASYONLARI İŞLETMECİLİĞİ ANONİM ŞİRKETİ",
+   "operatorKey": "CHECKPOINTSARJISTASYONLARIISLETMECILIGIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 7.89,
+    "max": 7.89
+   },
+   "dc": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "checkedAt": "2026-10-28",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "CNSSOLARSARJ",
+   "brandKey": "CNSSOLARSARJ",
+   "operatorName": "CNS SOLAR TAAHHÜT ENERJİ ANONİM ŞİRKETİ",
+   "operatorKey": "CNSSOLARTAAHHUTENERJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.15,
+    "max": 9.15
+   },
+   "dc": {
+    "min": 10.0,
+    "max": 10.0
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "E4SARJ",
+   "brandKey": "E4SARJ",
+   "operatorName": "TT VENTURES PROJE GELİŞTİRME ANONİM ŞİRKETİ",
+   "operatorKey": "TTVENTURESPROJEGELISTIRMEANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 15.99,
+    "max": 15.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ECOBOX",
+   "brandKey": "ECOBOX",
+   "operatorName": "ATAY GÜÇ VE ENERJİ SİSTEMLERİ İMALAT SANAYİ TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "ATAYGUCVEENERJISISTEMLERIIMALATSANAYITICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.29,
+    "max": 9.29
+   },
+   "dc": {
+    "min": 11.9,
+    "max": 11.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ECOJET",
+   "brandKey": "ECOJET",
+   "operatorName": "YENİ SÜRDÜRÜLEBİLİR ENERJİ TEKNOLOJİLERİ VE ÜRETİMLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "YENISURDURULEBILIRENERJITEKNOLOJILERIVEURETIMLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.99,
+    "max": 12.99
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "EKAENERJI",
+   "brandKey": "EKAENERJI",
+   "operatorName": "EKA ENERJİ VE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "operatorKey": "EKAENERJIVETEKNOLOJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.7,
+    "max": 9.7
+   },
+   "dc": {
+    "min": 12.8,
+    "max": 12.8
+   },
+   "checkedAt": "2026-10-08",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "EKOSARJENEKONOMIKENEKOLOJIKSEKIL",
+   "brandKey": "EKOSARJENEKONOMIKENEKOLOJIKSEKIL",
+   "operatorName": "HES GROUP ENERJİ İNŞAATVE SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "HESGROUPENERJIINSAATVESANAYITICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.49,
+    "max": 10.49
+   },
+   "dc": {
+    "min": 14.49,
+    "max": 14.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ELARISELEKTRIKLIARACSARJHIZMETLERI",
+   "brandKey": "ELARISELEKTRIKLIARACSARJHIZMETLERI",
+   "operatorName": "ELARİS ENERJİ YATIRIMLARI ANONİM ŞİRKETİ",
+   "operatorKey": "ELARISENERJIYATIRIMLARIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 10.0,
+    "max": 10.0
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ELECTRISE",
+   "brandKey": "ELECTRISE",
+   "operatorName": "CHARGE TEKNOLOJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "CHARGETEKNOLOJISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.5,
+    "max": 8.5
+   },
+   "dc": {
+    "min": 11.0,
+    "max": 11.0
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "EMODMOBILSARJISTASYONU",
+   "brandKey": "EMODMOBILSARJISTASYONU",
+   "operatorName": "MOD MALKARLAR OTOMOTİV SANAYİ TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "MODMALKARLAROTOMOTIVSANAYITICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 11.11,
+    "max": 11.11
+   },
+   "dc": {
+    "min": 13.61,
+    "max": 13.61
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ENERGYCHARGINGOPERATORNETWORKECON",
+   "brandKey": "ENERGYCHARGINGOPERATORNETWORKECON",
+   "operatorName": "GLOBAL İNOVATİF ENERJİ TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "GLOBALINOVATIFENERJITEKNOLOJILERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.49,
+    "max": 12.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ENERTURKRHGENERJI",
+   "brandKey": "ENERTURKRHGENERJI",
+   "operatorName": "RHG ENERTÜRK ENERJİ ÜRETİM VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "RHGENERTURKENERJIURETIMVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 13.5,
+    "max": 13.5
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "EPOWER",
+   "brandKey": "EPOWER",
+   "operatorName": "PETROL OFİSİ ANONİM ŞİRKETİ",
+   "operatorKey": "PETROLOFISIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.99,
+    "max": 8.99
+   },
+   "dc": {
+    "min": 11.99,
+    "max": 11.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "EPSIS",
+   "brandKey": "EPSIS",
+   "operatorName": "FORM ELEKTRİK İNŞAAT MÜHENDİSLİK ANONİM ŞİRKETİ",
+   "operatorKey": "FORMELEKTRIKINSAATMUHENDISLIKANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 12.5,
+    "max": 12.5
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ERCSISTEM",
+   "brandKey": "ERCSISTEM",
+   "operatorName": "ERC SİSTEM ELEKTRİK MAKİNA İMALAT TAAHHÜT SANAYİ  VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "ERCSISTEMELEKTRIKMAKINAIMALATTAAHHUTSANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.9,
+    "max": 8.9
+   },
+   "dc": {
+    "min": 10.9,
+    "max": 10.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ESARJ",
+   "brandKey": "ESARJ",
+   "operatorName": "EŞARJ ELEKTRİKLİ ARAÇLAR ŞARJ SİSTEMLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "ESARJELEKTRIKLIARACLARSARJSISTEMLERIANONIMSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/esarj",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 9.9,
+    "max": 14.9
+   },
+   "checkedAt": "2026-12-31",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "EVBEE",
+   "brandKey": "EVBEE",
+   "operatorName": "EVBEE ELEKTRİKLİ ARAÇ VE ŞARJ SİSTEMLERİ ENERJİ MÜHENDİSLİK ARGE SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "EVBEEELEKTRIKLIARACVESARJSISTEMLERIENERJIMUHENDISLIKARGESANAYITICARETANONIMSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/ev-bee",
+   "note": null,
+   "ac": {
+    "min": 9.95,
+    "max": 9.95
+   },
+   "dc": {
+    "min": 14.98,
+    "max": 14.98
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "EVCCHARGE",
+   "brandKey": "EVCCHARGE",
+   "operatorName": "EVCİL YATIRIM MÜHENDİSLİK MİMARLIK LİMİTED ŞİRKETİ",
+   "operatorKey": "EVCILYATIRIMMUHENDISLIKMIMARLIKLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.79,
+    "max": 9.79
+   },
+   "dc": {
+    "min": 13.79,
+    "max": 13.79
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "FASTGO",
+   "brandKey": "FASTGO",
+   "operatorName": "YENİ MODEL YAPAY ZEKA VE ROBOTİK TEKNOLOJİ HİZMETLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "YENIMODELYAPAYZEKAVEROBOTIKTEKNOLOJIHIZMETLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 12.49,
+    "max": 12.49
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "FIXCHARGE",
+   "brandKey": "FIXCHARGE",
+   "operatorName": "BEYTTÜRK ENERJİ ÜRETİM VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "BEYTTURKENERJIURETIMVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.98,
+    "max": 9.98
+   },
+   "dc": {
+    "min": 14.98,
+    "max": 14.98
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "FORTISENERJI",
+   "brandKey": "FORTISENERJI",
+   "operatorName": "FORTİS ENERJİ ELEKTRİK ÜRETİM ANONİM ŞİRKETİ",
+   "operatorKey": "FORTISENERJIELEKTRIKURETIMANONIMSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/fortis-sarj",
+   "note": null,
+   "ac": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "dc": {
+    "min": 15.9,
+    "max": 15.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "FZYENERGY",
+   "brandKey": "FZYENERGY",
+   "operatorName": "FZY ENERJİ ŞARJ SİSTEMLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "FZYENERJISARJSISTEMLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 12.3,
+    "max": 12.3
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "GCHARGE",
+   "brandKey": "GCHARGE",
+   "operatorName": "GERSAN ŞARJ SİSTEMLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "GERSANSARJSISTEMLERISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 7.8,
+    "max": 7.8
+   },
+   "dc": {
+    "min": 9.8,
+    "max": 9.8
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "GELDOL",
+   "brandKey": "GELDOL",
+   "operatorName": "ER ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "ERELEKTRONIKSANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 11.49,
+    "max": 11.49
+   },
+   "dc": {
+    "min": 13.99,
+    "max": 13.99
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "GETACHARGE",
+   "brandKey": "GETACHARGE",
+   "operatorName": "PROŞARJ ARAÇ ŞARJ SİSTEMLERİ ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "PROSARJARACSARJSISTEMLERIENERJISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.9,
+    "max": 13.9
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "GIOEV",
+   "brandKey": "GIOEV",
+   "operatorName": "GİOEV ŞARJ İSTASYONLARI İŞLETMELERİ ANONİM ŞİRKETİ",
+   "operatorKey": "GIOEVSARJISTASYONLARIISLETMELERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 13.73,
+    "max": 13.73
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "GOTEDYGO",
+   "brandKey": "GOTEDYGO",
+   "operatorName": "TEDY ENERJİ VE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "operatorKey": "TEDYENERJIVETEKNOLOJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "GREENSCIENCE",
+   "brandKey": "GREENSCIENCE",
+   "operatorName": "ZEY ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "ZEYENERJISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.9,
+    "max": 8.9
+   },
+   "dc": {
+    "min": 11.9,
+    "max": 11.9
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "GSMCHARGE",
+   "brandKey": "GSMCHARGE",
+   "operatorName": "GS MAR ELEKTRİK VE ELEKTRONİK CİHAZLAR SANAYİ DIŞ TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "GSMARELEKTRIKVEELEKTRONIKCIHAZLARSANAYIDISTICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 11.99,
+    "max": 11.99
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "HIZZLANCHARGENDRIVE",
+   "brandKey": "HIZZLANCHARGENDRIVE",
+   "operatorName": "JETCO ELEKTRİK ELEKTRONİK YÜKSEK TEKNOLOJİ HİZMETLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "JETCOELEKTRIKELEKTRONIKYUKSEKTEKNOLOJIHIZMETLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.99,
+    "max": 12.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "KOFTECIYUSUF",
+   "brandKey": "KOFTECIYUSUF",
+   "operatorName": "KÖFTECİ YUSUF HAZIR YEMEK TEMİZLİK CANLI HAYVAN ET MAMÜLLERİ ENTEGRE GIDA İTHALAT İHRACAT SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "KOFTECIYUSUFHAZIRYEMEKTEMIZLIKCANLIHAYVANETMAMULLERIENTEGREGIDAITHALATIHRACATSANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.95,
+    "max": 9.95
+   },
+   "dc": {
+    "min": 14.98,
+    "max": 14.98
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "KRNENERJISARJISTASYONLARI",
+   "brandKey": "KRNENERJISARJISTASYONLARI",
+   "operatorName": "ARTI KURUMSAL KART VE PETROL HİZMETLERİ TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "ARTIKURUMSALKARTVEPETROLHIZMETLERITICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.98,
+    "max": 9.98
+   },
+   "dc": {
+    "min": 12.98,
+    "max": 12.98
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MAGICLINE",
+   "brandKey": "MAGICLINE",
+   "operatorName": "MAGİCLİNE ENERJİ SİSTEMLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "MAGICLINEENERJISISTEMLERISANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/magicline",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.5,
+    "max": 13.5
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "MEISCHARGE",
+   "brandKey": "MEISCHARGE",
+   "operatorName": "MEİS CHARGE TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "MEISCHARGETEKNOLOJILERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.5,
+    "max": 9.5
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MERCURY",
+   "brandKey": "MERCURY",
+   "operatorName": "MERCURY ŞARJ HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "MERCURYSARJHIZMETLERISANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 13.49,
+    "max": 13.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MINUSENERGY",
+   "brandKey": "MINUSENERGY",
+   "operatorName": "MINUS ENERGY ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "MINUSENERGYENERJISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.2,
+    "max": 9.2
+   },
+   "dc": {
+    "min": 12.5,
+    "max": 12.5
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MITHRAPOD",
+   "brandKey": "MITHRAPOD",
+   "operatorName": "MİTHRA POD ELEKTRİK VE ELEKTRONİK OTOMASYON SİSTEMLERİ İMALAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "MITHRAPODELEKTRIKVEELEKTRONIKOTOMASYONSISTEMLERIIMALATSANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 15.59,
+    "max": 15.59
+   },
+   "checkedAt": "2026-10-28",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MONOKONELEKTRIK",
+   "brandKey": "MONOKONELEKTRIK",
+   "operatorName": "MONOKON ELEKTRİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "MONOKONELEKTRIKSANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.5,
+    "max": 9.5
+   },
+   "dc": {
+    "min": 12.5,
+    "max": 12.5
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MULTIFORCE",
+   "brandKey": "MULTIFORCE",
+   "operatorName": "FULL ELEKTRİKLİ ARAÇLAR ŞARJ AĞI İSTASYONLARI İŞLETMECİLİĞİ ENERJİ TİCARET VE SANAYİ ANONİM ŞİRKETİ",
+   "operatorKey": "FULLELEKTRIKLIARACLARSARJAGIISTASYONLARIISLETMECILIGIENERJITICARETVESANAYIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.5,
+    "max": 10.5
+   },
+   "dc": {
+    "min": 13.49,
+    "max": 13.49
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MYCHARGE",
+   "brandKey": "MYCHARGE",
+   "operatorName": "MANAS İPLİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "MANASIPLIKSANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.81,
+    "max": 9.81
+   },
+   "dc": {
+    "min": 13.0,
+    "max": 13.0
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MYPOWER",
+   "brandKey": "MYPOWER",
+   "operatorName": "AKDEN GEMİ İŞLETMECİLİĞİ VE DENİZCİLİK TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "AKDENGEMIISLETMECILIGIVEDENIZCILIKTICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 11.5,
+    "max": 11.5
+   },
+   "dc": {
+    "min": 13.6,
+    "max": 13.6
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "MYZCO",
+   "brandKey": "MYZCO",
+   "operatorName": "MYZ ENERJİ ANONİM ŞİRKETİ",
+   "operatorKey": "MYZENERJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.9,
+    "max": 13.9
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "OBISARJ",
+   "brandKey": "OBISARJ",
+   "operatorName": "OBİŞARJ ELEKTRİKLİ ARAÇ ŞARJ SİSTEMLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "OBISARJELEKTRIKLIARACSARJSISTEMLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 15.95,
+    "max": 15.95
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ODEONSARJ",
+   "brandKey": "ODEONSARJ",
+   "operatorName": "BEPET PETROL ÜRÜNLERİ TURİZM TAŞIMACILIK MÜHENDİSLİK HİZMETLERİ İNŞAAT TAAHHÜT YAPI MALZEMELERİ GIDA TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "BEPETPETROLURUNLERITURIZMTASIMACILIKMUHENDISLIKHIZMETLERIINSAATTAAHHUTYAPIMALZEMELERIGIDATICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.89,
+    "max": 10.89
+   },
+   "dc": {
+    "min": 13.89,
+    "max": 13.89
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ONIZSARJ",
+   "brandKey": "ONIZSARJ",
+   "operatorName": "ASM DEKORASYON MOBİLYA  GRANİT MERMER İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "ASMDEKORASYONMOBILYAGRANITMERMERINSAATSANAYITICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.95,
+    "max": 13.95
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ONLIFE",
+   "brandKey": "ONLIFE",
+   "operatorName": "FİLOPORT ARAÇ KİRALAMA VE SERVİS ANONİM ŞİRKETİ",
+   "operatorKey": "FILOPORTARACKIRALAMAVESERVISANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.99,
+    "max": 12.99
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "OTOPRIZ",
+   "brandKey": "OTOPRIZ",
+   "operatorName": "DİCLE KÖK ENERJİ YATIRIM ANONİM ŞİRKETİ",
+   "operatorKey": "DICLEKOKENERJIYATIRIMANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.9,
+    "max": 13.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "OTOWATT",
+   "brandKey": "OTOWATT",
+   "operatorName": "AYDEM PLUS ENERJİ ÇÖZÜMLERİ TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "AYDEMPLUSENERJICOZUMLERITICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "PILSTOP",
+   "brandKey": "PILSTOP",
+   "operatorName": "RDS GAYRİMENKUL DANIŞMANLIK ANONİM ŞİRKETİ",
+   "operatorKey": "RDSGAYRIMENKULDANISMANLIKANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.95,
+    "max": 9.95
+   },
+   "dc": {
+    "min": 14.98,
+    "max": 14.98
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "PIRIMGIDAVEMESRUBATSANVETICLTDSTI",
+   "brandKey": "PIRIMGIDAVEMESRUBATSANVETICLTDSTI",
+   "operatorName": "PİRİM GIDA VE MEŞRUBAT SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "PIRIMGIDAVEMESRUBATSANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 12.49,
+    "max": 12.49
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "PLECOADVERTISECHARGE",
+   "brandKey": "PLECOADVERTISECHARGE",
+   "operatorName": "ÖZKA ENERJİ YATIRIMLARI ANONİM ŞİRKETİ",
+   "operatorKey": "OZKAENERJIYATIRIMLARIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 11.99,
+    "max": 11.99
+   },
+   "dc": {
+    "min": 15.49,
+    "max": 15.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "PLUGDRIVE",
+   "brandKey": "PLUGDRIVE",
+   "operatorName": "PGD ENERJİ YATIRIMLARI SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "PGDENERJIYATIRIMLARISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.99,
+    "max": 12.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "POWERPAYBYMETROPOLCARD",
+   "brandKey": "POWERPAYBYMETROPOLCARD",
+   "operatorName": "METROPOL ŞARJ ENERJİ VE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "operatorKey": "METROPOLSARJENERJIVETEKNOLOJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "POWERSARJ",
+   "brandKey": "POWERSARJ",
+   "operatorName": "WHITE ROSE MOTOR SANAYİ VE OTOMASYON TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "WHITEROSEMOTORSANAYIVEOTOMASYONTICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 10.9,
+    "max": 10.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "PROMASTER",
+   "brandKey": "PROMASTER",
+   "operatorName": "PROMASTER ELEKTRONİK ELEKTRİK ANONİM ŞİRKETİ",
+   "operatorKey": "PROMASTERELEKTRONIKELEKTRIKANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.5,
+    "max": 8.5
+   },
+   "dc": {
+    "min": 11.5,
+    "max": 11.5
+   },
+   "checkedAt": "2026-12-04",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "QCHARGE",
+   "brandKey": "QCHARGE",
+   "operatorName": "META MOBİLİTE ENERJİ ANONİM ŞİRKETİ",
+   "operatorKey": "METAMOBILITEENERJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.95,
+    "max": 9.95
+   },
+   "dc": {
+    "min": 15.36,
+    "max": 15.36
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "QOPUZENERGYPROTONNEUTRON",
+   "brandKey": "QOPUZENERGYPROTONNEUTRON",
+   "operatorName": "SENA GÜNEŞ PANEL SANAYİ ENERJİ VE İNŞAAT ANONİM ŞİRKETİ",
+   "operatorKey": "SENAGUNESPANELSANAYIENERJIVEINSAATANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.76,
+    "max": 9.76
+   },
+   "dc": {
+    "min": 11.9,
+    "max": 11.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "RONESANSCHARGER",
+   "brandKey": "RONESANSCHARGER",
+   "operatorName": "RÖNESANS ŞARJ İSTASYON ENERJİ YATIRIMLARI ANONİM ŞİRKETİ",
+   "operatorKey": "RONESANSSARJISTASYONENERJIYATIRIMLARIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 15.99,
+    "max": 15.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "ROYAL",
+   "brandKey": "ROYAL",
+   "operatorName": "FEDERAL ELEKTRİK YATIRIM VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "FEDERALELEKTRIKYATIRIMVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.75,
+    "max": 13.75
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "RSTCHARGEPOINT",
+   "brandKey": "RSTCHARGEPOINT",
+   "operatorName": "RST TEKNOLOJİ HİZMETLERİ VE ENERJİ SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "RSTTEKNOLOJIHIZMETLERIVEENERJISANAYITICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 5.9,
+    "max": 5.9
+   },
+   "dc": {
+    "min": 13.99,
+    "max": 13.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SARJEDPARK",
+   "brandKey": "SARJEDPARK",
+   "operatorName": "ŞARJED ELEKTRİKLİ ARAÇLAR ŞARJ SİSTEMLERİ LİMİTED ŞİRKETİ",
+   "operatorKey": "SARJEDELEKTRIKLIARACLARSARJSISTEMLERILIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SARJLAN",
+   "brandKey": "SARJLAN",
+   "operatorName": "ŞARJLAN TEKNOLOJİ ANONİM ŞİRKETİ",
+   "operatorKey": "SARJLANTEKNOLOJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 13.49,
+    "max": 13.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SARJPARKPARKEDINSARJEDIN",
+   "brandKey": "SARJPARKPARKEDINSARJEDIN",
+   "operatorName": "İSTANBUL ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "ISTANBULENERJISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.45,
+    "max": 8.45
+   },
+   "dc": {
+    "min": 12.45,
+    "max": 12.45
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SARJPLUS",
+   "brandKey": "SARJPLUS",
+   "operatorName": "ŞARJPLUS ELEKTRİKLİ ARAÇ ŞARJ SİSTEMLERİ LİMİTED ŞİRKETİ",
+   "operatorKey": "SARJPLUSELEKTRIKLIARACSARJSISTEMLERILIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SARJSTART",
+   "brandKey": "SARJSTART",
+   "operatorName": "KOÇASLANLAR AKARYAKIT ENERJİ PETROL ÜRÜNLERİ SANAYİ TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "KOCASLANLARAKARYAKITENERJIPETROLURUNLERISANAYITICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.5,
+    "max": 9.5
+   },
+   "dc": {
+    "min": 12.75,
+    "max": 12.75
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SARJTAK",
+   "brandKey": "SARJTAK",
+   "operatorName": "TAYRAN GRUP İNŞAAT ANONİM ŞİRKETİ",
+   "operatorKey": "TAYRANGRUPINSAATANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 14.99,
+    "max": 14.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SEPASAKILLICOZUMLERANONIMSIRKETI",
+   "brandKey": "SEPASAKILLICOZUMLERANONIMSIRKETI",
+   "operatorName": "SEPAŞ AKILLI ÇÖZÜMLER ANONİM ŞİRKETİ",
+   "operatorKey": "SEPASAKILLICOZUMLERANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SHELL",
+   "brandKey": "SHELL",
+   "operatorName": "SHELL & TURCAS PETROL ANONİM ŞİRKETİ",
+   "operatorKey": "SHELLTURCASPETROLANONIMSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/shell-recharge",
+   "note": null,
+   "ac": {
+    "min": 10.99,
+    "max": 12.99
+   },
+   "dc": {
+    "min": 10.99,
+    "max": 16.99
+   },
+   "checkedAt": "2026-12-19",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "SKYWORLDSOLARENERJI",
+   "brandKey": "SKYWORLDSOLARENERJI",
+   "operatorName": "SKY WORLD SOLAR ENERJİ ANONIM ŞİRKETİ",
+   "operatorKey": "SKYWORLDSOLARENERJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 11.99,
+    "max": 11.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SOLARSARJ",
+   "brandKey": "SOLARSARJ",
+   "operatorName": "SOLAR ARAÇ ŞARJ HİZMETLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "SOLARARACSARJHIZMETLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 12.99,
+    "max": 12.99
+   },
+   "dc": {
+    "min": 16.49,
+    "max": 16.49
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SOLINVED",
+   "brandKey": "SOLINVED",
+   "operatorName": "SOLİNVED GÜNEŞ VE BATARYA TEKNOLOJİLERİ \r\nANONİM ŞİRKETİ",
+   "operatorKey": "SOLINVEDGUNESVEBATARYATEKNOLOJILERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 13.99,
+    "max": 13.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SPECTRUMGIRISIMCILIK",
+   "brandKey": "SPECTRUMGIRISIMCILIK",
+   "operatorName": "SPECTRUM GİRİŞİMCİLİK YATIRIMCILIK YAZILIM DANIŞMANLIK ANONİM ŞİRKETİ",
+   "operatorKey": "SPECTRUMGIRISIMCILIKYATIRIMCILIKYAZILIMDANISMANLIKANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.89,
+    "max": 9.89
+   },
+   "dc": {
+    "min": 12.96,
+    "max": 12.96
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SSSARJSTOPGUVENLISARJNOKTASI",
+   "brandKey": "SSSARJSTOPGUVENLISARJNOKTASI",
+   "operatorName": "KARAKUŞLAR HALI TEKSTİL SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "KARAKUSLARHALITEKSTILSANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 12.99,
+    "max": 12.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SUNLIGHT",
+   "brandKey": "SUNLIGHT",
+   "operatorName": "MYWEST İNŞAAT TURİZM GIDA TARIM HAYVANCILIK REKLAM EĞİTİM TEKSTİL MEDİKAL SANAYİ VE TİCARET LTD.ŞTİ.",
+   "operatorKey": "MYWESTINSAATTURIZMGIDATARIMHAYVANCILIKREKLAMEGITIMTEKSTILMEDIKALSANAYIVETICARETLTDSTI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 11.4,
+    "max": 11.4
+   },
+   "dc": {
+    "min": 14.88,
+    "max": 14.88
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "SWAPP",
+   "brandKey": "SWAPP",
+   "operatorName": "DUMANOĞLU ENERJİ YATIRIM ANONİM ŞİRKETİ",
+   "operatorKey": "DUMANOGLUENERJIYATIRIMANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.0,
+    "max": 8.0
+   },
+   "dc": {
+    "min": 10.0,
+    "max": 10.0
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "TAMSARJ",
+   "brandKey": "TAMSARJ",
+   "operatorName": "TEKNO METAL ÜRÜNLERİ İMALAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "TEKNOMETALURUNLERIIMALATSANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.49,
+    "max": 10.49
+   },
+   "dc": {
+    "min": 13.99,
+    "max": 13.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "TEKNUS",
+   "brandKey": "TEKNUS",
+   "operatorName": "TEKNUS MÜHENDİSLİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "TEKNUSMUHENDISLIKSANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.95,
+    "max": 9.95
+   },
+   "dc": {
+    "min": 14.98,
+    "max": 14.98
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "TESLA",
+   "brandKey": "TESLA",
+   "operatorName": "TESLA MOTORLARI SATIŞ VE HİZMETLERİ LİMİTED ŞİRKETİ",
+   "operatorKey": "TESLAMOTORLARISATISVEHIZMETLERILIMITEDSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/tesla-supercharger",
+   "note": null,
+   "ac": null,
+   "dc": {
+    "min": 10.4,
+    "max": 13.0
+   },
+   "checkedAt": "2026-10-04",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "TOGER",
+   "brandKey": "TOGER",
+   "operatorName": "MİONTİ ENERJİ VE TEKNOLOJİ ANONİM ŞİRKETİ",
+   "operatorKey": "MIONTIENERJIVETEKNOLOJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.39,
+    "max": 13.39
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "TRCHARGE",
+   "brandKey": "TRCHARGE",
+   "operatorName": "OTP OĞULTÜRK PANO İMALAT İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "OTPOGULTURKPANOIMALATITHALATIHRACATSANAYIVETICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.5,
+    "max": 13.5
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "TRIPY",
+   "brandKey": "TRIPY",
+   "operatorName": "TRİPY MOBİLİTY TEKNOLOJİ ANONİM ŞİRKETİ",
+   "operatorKey": "TRIPYMOBILITYTEKNOLOJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.5,
+    "max": 9.5
+   },
+   "dc": {
+    "min": 12.99,
+    "max": 12.99
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "TURKSARJ",
+   "brandKey": "TURKSARJ",
+   "operatorName": "ENERJİTURK ENERJİ YATIRIM ANONİM ŞİRKETİ",
+   "operatorKey": "ENERJITURKENERJIYATIRIMANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.4,
+    "max": 9.4
+   },
+   "dc": {
+    "min": 11.8,
+    "max": 11.8
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "TURUNCUMUHENDISLIK",
+   "brandKey": "TURUNCUMUHENDISLIK",
+   "operatorName": "TURUNCU MÜHENDİSLİK ELEKTRİK TAAH.SAN.VE DIŞ TİC. LTD. ŞTİ.",
+   "operatorKey": "TURUNCUMUHENDISLIKELEKTRIKTAAHSANVEDISTICLTDSTI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.49,
+    "max": 9.49
+   },
+   "dc": {
+    "min": 12.0,
+    "max": 12.0
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "TUVTURK",
+   "brandKey": "TUVTURK",
+   "operatorName": "TÜVTURK KUZEY TAŞIT MUAYENE İSTASYONLARI YAPIM VE İŞLETİM ANONİM ŞİRKETİ",
+   "operatorKey": "TUVTURKKUZEYTASITMUAYENEISTASYONLARIYAPIMVEISLETIMANONIMSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/tuvturk",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 13.7,
+    "max": 13.7
+   },
+   "checkedAt": "2026-12-19",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "USARJ",
+   "brandKey": "USARJ",
+   "operatorName": "TCDD TEKNİK MÜHENDİSLİK VE MÜŞAVİRLİK ANONİM ŞİRKETİ",
+   "operatorKey": "TCDDTEKNIKMUHENDISLIKVEMUSAVIRLIKANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.95,
+    "max": 9.95
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "VALE",
+   "brandKey": "VALE",
+   "operatorName": "ULTRAMETRİK ENERJİ BİLGİSAYAR İNŞAAT KUYUMCULUK GIDA SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ",
+   "operatorKey": "ULTRAMETRIKENERJIBILGISAYARINSAATKUYUMCULUKGIDASANAYIVEDISTICARETLIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 11.49,
+    "max": 11.49
+   },
+   "dc": {
+    "min": 16.49,
+    "max": 16.49
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "VILAMPO",
+   "brandKey": "VILAMPO",
+   "operatorName": "VİTALEN ENERJİ ANONİM ŞİRKETİ",
+   "operatorKey": "VITALENENERJIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.39,
+    "max": 10.39
+   },
+   "dc": {
+    "min": 12.89,
+    "max": 12.89
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "VIZYONEKS",
+   "brandKey": "VIZYONEKS",
+   "operatorName": "VİZYONEKS BİLGİ TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "VIZYONEKSBILGITEKNOLOJILERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 8.0,
+    "max": 8.0
+   },
+   "dc": {
+    "min": 12.0,
+    "max": 12.0
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "VOLTGO",
+   "brandKey": "VOLTGO",
+   "operatorName": "VOLTGO ŞARJ HİZMETLERİ ANONİM ŞİRKETİ",
+   "operatorKey": "VOLTGOSARJHIZMETLERIANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.5,
+    "max": 9.5
+   },
+   "dc": {
+    "min": 12.4,
+    "max": 12.4
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "VOLTI",
+   "brandKey": "VOLTI",
+   "operatorName": "VOLNET ENERJİ SİSTEMLERİ SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "VOLNETENERJISISTEMLERISANAYITICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 9.99
+   },
+   "dc": {
+    "min": 15.7,
+    "max": 15.7
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "VOLTRUN",
+   "brandKey": "VOLTRUN",
+   "operatorName": "VOLTRUN ENERJİ ANONİM ŞİRKETİ",
+   "operatorKey": "VOLTRUNENERJIANONIMSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/voltrun",
+   "note": null,
+   "ac": {
+    "min": 9.9,
+    "max": 9.9
+   },
+   "dc": {
+    "min": 12.9,
+    "max": 12.9
+   },
+   "checkedAt": "2026-12-26",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "WATMOBILITE",
+   "brandKey": "WATMOBILITE",
+   "operatorName": "WAT MOBİLİTE ÇÖZÜMLERİ TEKNOLOJİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "WATMOBILITECOZUMLERITEKNOLOJIVETICARETANONIMSIRKETI",
+   "source": "https://sarjfiyatlari.com.tr/sarj-operatoru/wat-mobilite",
+   "note": null,
+   "ac": {
+    "min": 9.99,
+    "max": 10.99
+   },
+   "dc": {
+    "min": 11.99,
+    "max": 14.49
+   },
+   "checkedAt": "2027-01-01",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjfiyatlari.com.tr"
+  },
+  {
+   "brand": "WATTARYA",
+   "brandKey": "WATTARYA",
+   "operatorName": "WATTARYA ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "operatorKey": "WATTARYAENERJISANAYIVETICARETANONIMSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 9.95,
+    "max": 9.95
+   },
+   "dc": {
+    "min": 13.45,
+    "max": 13.45
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
+  },
+  {
+   "brand": "WATTREISE",
+   "brandKey": "WATTREISE",
+   "operatorName": "SANTA SOLAR ENERJİ LİMİTED ŞİRKETİ",
+   "operatorKey": "SANTASOLARENERJILIMITEDSIRKETI",
+   "source": "https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+   "note": null,
+   "ac": {
+    "min": 10.49,
+    "max": 10.49
+   },
+   "dc": {
+    "min": 13.64,
+    "max": 13.64
+   },
+   "checkedAt": "2027-01-02",
+   "stale": false,
+   "sourceKind": "aggregator",
+   "via": "sarjharitasi.tr"
   }
  ]
 }
