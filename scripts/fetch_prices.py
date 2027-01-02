@@ -5,6 +5,10 @@ EPDK verisinde fiyat yoktur. Her operatör için resmi fiyat sayfası ve fiyatı
 Bir sayfa okunamazsa (site değişti, erişilemedi) uydurma değer üretilmez: önceki geçerli fiyat
 `checkedAt` tarihiyle korunur ve `stale: true` olarak işaretlenir.
 
+Yardımcı siteler (öncelik hep resmi sitede): resmi sayfası betikte olmayan ya da okunamayan/engelleyen
+firmalar için fiyat karşılaştırma siteleri (sarjharitasi.tr, sarjfiyatlari.com.tr) okunur. İkisinde de varsa
+son kontrol tarihi en yeni olan alınır; 90 günden eski değer alınmaz. Bu kayıtlar `sourceKind: "aggregator"`.
+
 Kullanım: python3 scripts/fetch_prices.py
 """
 
@@ -117,6 +121,30 @@ OPERATORS = [
 ]
 
 
+# Yardımcı sitelerdeki ad (norm) → EPDK "marka" (norm); adı birebir tutanlar için gerekmez.
+AGGREGATOR_ALIASES = {
+    "VOLTINET": "VOLTI", "MITHRA": "MITHRAPOD", "PLECO": "PLECOADVERTISECHARGE", "VARR": "VARRTM",
+    "EKOSARJ": "EKOSARJENEKONOMIKENEKOLOJIKSEKIL", "MYZCOCHARGE": "MYZCO", "ROYALCHARGERS": "ROYAL",
+    "EMOD": "EMODMOBILSARJISTASYONU", "RHG": "ENERTURKRHGENERJI", "RHGENERTURK": "ENERTURKRHGENERJI",
+    "MERCURYSARJ": "MERCURY", "TORASARJ": "TORA", "KESSARJ": "KES", "HIZZLAN": "HIZZLANCHARGENDRIVE",
+    "SARJSTOP": "SSSARJSTOPGUVENLISARJNOKTASI", "KRNENERJI": "KRNENERJISARJISTASYONLARI",
+    "SPECTRUM": "SPECTRUMGIRISIMCILIK", "ARCONA": "AARCONA", "MEIS": "MEISCHARGE",
+    "POWERPAY": "POWERPAYBYMETROPOLCARD", "SEPAS": "SEPASAKILLICOZUMLERANONIMSIRKETI",
+    "SEPASCHARGE": "SEPASAKILLICOZUMLERANONIMSIRKETI", "TEDY": "GOTEDYGO", "MONOKON": "MONOKONELEKTRIK",
+    "ASTOR": "ASTORSARJ", "ECON": "ENERGYCHARGINGOPERATORNETWORKECON",
+    "PIRIMSARJ": "PIRIMGIDAVEMESRUBATSANVETICLTDSTI", "VERDEPUNTO": "ARARMAKSISARVERDEPUNTO",
+    "SARJPARK": "SARJPARKPARKEDINSARJEDIN", "TURUNCUSARJ": "TURUNCUMUHENDISLIK", "ZEPLINENERJI": "ZEPLINCARRENTAL",
+    "SKYWORLD": "SKYWORLDSOLARENERJI", "QOPUZENERGY": "QOPUZENERGYPROTONNEUTRON", "ERCCHARGE": "ERCSISTEM",
+    "ELARIS": "ELARISELEKTRIKLIARACSARJHIZMETLERI", "3ASARJ": "3A", "VZXSARJVIZYONEKS": "VIZYONEKS",
+    "PETROLOFISIEPOWER": "EPOWER", "MIGGOMIGROS": "MIGGO", "SHELLRECHARGE": "SHELL", "TRUGOTOGG": "TRUGO",
+    "PLUGDRIVEPGDENERJI": "PLUGDRIVE", "TESLASUPERCHARGER": "TESLA", "CVCHARGING": "CHARGINGVEHICLESCV",
+    "FORTISSARJ": "FORTISENERJI", "TUVTURK": "TUVTURK", "AOSTECHNOLOGY": "AOSTECHNOLOGY",
+}
+AGGREGATOR_MAX_AGE_DAYS = 90
+TR_MONTHS = {"OCA": 1, "SUB": 2, "MAR": 3, "NIS": 4, "MAY": 5, "HAZ": 6,
+             "TEM": 7, "AGU": 8, "EYL": 9, "EKI": 10, "KAS": 11, "ARA": 12}
+
+
 def norm(s: str) -> str:
     s = (s or "").replace("İ", "I").replace("ı", "i").upper()
     s = unicodedata.normalize("NFKD", s)
@@ -179,6 +207,99 @@ def echargo_summary(api: str, site: str) -> tuple[dict | None, dict | None]:
     return out.get(1), out.get(2)
 
 
+def tr_date(text: str | None) -> str | None:
+    """"02 Ocak 2027 08:30" / "26 Ara 2026" → "2027-01-02"."""
+    m = re.search(r"(\d{1,2})\s+(\S+)\s+(\d{4})", text or "")
+    month = TR_MONTHS.get(norm(m.group(2))[:3]) if m else None
+    return f"{m.group(3)}-{month:02d}-{int(m.group(1)):02d}" if month else None
+
+
+def price_cell(text: str) -> dict | None:
+    """"9,99" / "9,99–13,49" / "-" → {"min", "max"} (makul aralık dışı = yok)."""
+    values = [float(v.replace(",", ".")) for v in re.findall(r"\d{1,2}[.,]\d{1,2}", text or "")]
+    if not values or not all(3 <= v <= 40 for v in values):
+        return None
+    return {"min": min(values), "max": max(values)}
+
+
+def fetch_html(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "tr"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "ignore")
+
+
+def sarjharitasi() -> dict[str, dict]:
+    """sarjharitasi.tr tablosu: marka, AC, DC ve marka başına son kontrol tarihi."""
+    url = "https://sarjharitasi.tr/guncel-sarj-ucretleri/"
+    out = {}
+    for m in re.finditer(r'<tr data-brand-name="[^"]*">(.*?)</tr>', fetch_html(url), re.S):
+        row = m.group(1)
+        name = re.search(r'class="price-brand">(.*?)</span>', row, re.S)
+        if not name:
+            continue
+        cell = lambda cls: (re.search(rf'class="{cls}">(.*?)</span>', row, re.S) or [None, ""])[1]
+        checked = re.search(r'data-last-check="([^"]*)"', row)
+        out[norm(html.unescape(name.group(1)))] = {
+            "ac": price_cell(cell("price-ac")), "dc": price_cell(cell("price-dc")),
+            "checkedAt": tr_date(checked.group(1) if checked else None), "source": url, "via": "sarjharitasi.tr"}
+    return out
+
+
+def sarjfiyatlari() -> dict[str, dict]:
+    """sarjfiyatlari.com.tr tablosu; son kontrol tarihi operatör sayfasından (yalnız gerektiğinde) okunur."""
+    url = "https://sarjfiyatlari.com.tr/guncel-sarj-fiyatlari"
+    out = {}
+    for m in re.finditer(r'<tr[^>]*>\s*<td class="sf-rank.*?</tr>', fetch_html(url), re.S):
+        row = m.group(0)
+        link = re.search(r'<a href="(/sarj-operatoru/[^"]*)">(.*?)</a>', row, re.S)
+        if not link:
+            continue
+        def cell(cls: str) -> dict | None:
+            x = re.search(rf'sf-c-{cls}">(.*?)</td>', row, re.S)
+            return price_cell(re.sub(r'<span class="sf-sr">.*?</span>|<[^>]+>', "", x.group(1))) if x else None
+        out[norm(html.unescape(link.group(2)))] = {
+            "ac": cell("ac"), "dc": cell("dc"), "checkedAt": None,
+            "source": "https://sarjfiyatlari.com.tr" + link.group(1), "via": "sarjfiyatlari.com.tr"}
+    return out
+
+
+def sarjfiyatlari_checked(entry: dict) -> str | None:
+    text = page_text(entry["source"])
+    m = re.search(r"Son kontrol:\s*(\d{1,2}\s+\S+\s+\d{4})", text)
+    return tr_date(m.group(1)) if m else None
+
+
+def aggregator_prices() -> dict[str, list[dict]]:
+    """EPDK marka (norm) → yardımcı site kayıtları."""
+    found: dict[str, list[dict]] = {}
+    for reader in (sarjharitasi, sarjfiyatlari):
+        try:
+            site = reader()
+            print(f"✓ yardımcı site {reader.__name__}: {len(site)} firma")
+        except Exception as error:  # noqa: BLE001
+            print(f"::warning::yardımcı site {reader.__name__} okunamadı ({error})")
+            continue
+        for name, entry in site.items():
+            if entry["ac"] or entry["dc"]:
+                found.setdefault(AGGREGATOR_ALIASES.get(name, name), []).append(entry)
+    return found
+
+
+def best_aggregator(entries: list[dict], today: str) -> dict | None:
+    """Son kontrolü en yeni kayıt (çok eski olanlar alınmaz)."""
+    for e in entries:
+        if e["checkedAt"] is None and e["via"] == "sarjfiyatlari.com.tr":
+            try:
+                if robots_allows(e["source"]):
+                    e["checkedAt"] = sarjfiyatlari_checked(e)
+                time.sleep(1)
+            except Exception:  # noqa: BLE001
+                pass
+    limit = datetime.fromisoformat(today).toordinal() - AGGREGATOR_MAX_AGE_DAYS
+    fresh = [e for e in entries if e["checkedAt"] and datetime.fromisoformat(e["checkedAt"]).toordinal() >= limit]
+    return max(fresh, key=lambda e: e["checkedAt"], default=None)
+
+
 def operator_names() -> dict[str, str]:
     """EPDK verisinden marka → işletmeci ünvanı (fiyatı istasyonlara bağlamak için)."""
     rows = json.loads((DATA_DIR / "stations.json").read_text(encoding="utf-8"))["data"]
@@ -198,6 +319,10 @@ def main() -> int:
     names = operator_names()
     today = datetime.now(timezone.utc).date().isoformat()
     result, failures = [], 0
+    aggregated = {}
+    if all(robots_allows(u) for u in ("https://sarjharitasi.tr/guncel-sarj-ucretleri/",
+                                      "https://sarjfiyatlari.com.tr/guncel-sarj-fiyatlari")):
+        aggregated = aggregator_prices()
 
     for op in OPERATORS:
         key = norm(op["brand"])
@@ -217,6 +342,16 @@ def main() -> int:
         except Exception as error:  # noqa: BLE001
             failures += 1
             old = previous.get(key)
+            # Resmi site okunamadı: yardımcı sitedeki değer eldeki son resmi okumadan yeniyse o kullanılır.
+            alt = best_aggregator(aggregated.get(key, []), today)
+            if alt and (not old or old.get("sourceKind") == "aggregator" or alt["checkedAt"] > (old.get("checkedAt") or "")):
+                entry.update(ac=alt["ac"], dc=alt["dc"], checkedAt=alt["checkedAt"], stale=False,
+                             source=alt["source"], sourceKind="aggregator", via=alt["via"])
+                print(f"::warning::{op['brand']} resmi sitesi okunamadı ({error}); {alt['via']} kullanıldı.")
+                result.append(entry)
+                continue
+            if old and old.get("sourceKind") == "aggregator":
+                old = None
             if old:
                 entry.update(ac=old.get("ac"), dc=old.get("dc"), checkedAt=old.get("checkedAt"), stale=True)
             print(f"::warning::{op['brand']} fiyatı okunamadı ({error}); "
@@ -226,8 +361,21 @@ def main() -> int:
         result.append(entry)
         time.sleep(1)
 
+    # Resmi sayfası betikte olmayan firmalar: yalnız yardımcı sitelerden.
+    official_keys = {norm(op["brand"]) for op in OPERATORS}
+    for key in sorted(set(aggregated) - official_keys):
+        if key not in names:
+            continue  # EPDK'da böyle bir marka yok (eşleşmeyen ad)
+        alt = best_aggregator(aggregated[key], today)
+        if not alt:
+            continue
+        result.append({"brand": key, "brandKey": key, "operatorName": names[key], "operatorKey": norm(names[key]),
+                       "source": alt["source"], "note": None, "ac": alt["ac"], "dc": alt["dc"],
+                       "checkedAt": alt["checkedAt"], "stale": False, "sourceKind": "aggregator", "via": alt["via"]})
+        print(f"✓ {key} ({alt['via']}): AC {alt['ac']} DC {alt['dc']} · {alt['checkedAt']}")
+
     payload = {"v": 1, "currency": "TRY", "unit": "kWh", "vatIncluded": True,
-               "source": "Operatörlerin resmi web siteleri", "operators": result}
+               "source": "Operatörlerin resmi web siteleri; okunamayanlar sarjharitasi.tr / sarjfiyatlari.com.tr", "operators": result}
     new_json = json.dumps(payload, ensure_ascii=False, indent=1) + "\n"
     if path.exists() and path.read_text(encoding="utf-8") == new_json:
         print("Fiyatlarda değişiklik yok.")
