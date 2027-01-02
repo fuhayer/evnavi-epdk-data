@@ -44,8 +44,9 @@ OPERATORS = [
      "dc": rf"{NUM}\s*TL/kWh fiyatla",
      "note": "Ağın tamamı DC. Seçili istasyonlarda kampanyalı fiyat uygulanabilir."},
     {"brand": "oncharge", "url": "https://www.oncharge.com.tr/fiyatlar",
-     "ac": rf"AC Soket Tarifesi\s*{NUM}\s*TL",
-     "dc": rf"DC Soket Tarifesi\s*{NUM}\s*TL",
+     # Sayfada kampanya fiyatları da var ("Genel fiyat" öncesi); genel tarife güç sınırıyla yazılan satırdır.
+     "ac": rf"AC şarj\s*{NUM}\s*TL/kWh\s*22",
+     "dc": rf"DC hızlı şarj\s*{NUM}\s*TL/kWh\s*40",
      "note": "Lokasyon veya soket bazlı fiyatlar değişebilir."},
     {"brand": "Otojet", "url": "https://www.oto-jet.com.tr/fiyatlarimiz",
      "ac": rf"AC Tarife\s*₺\s*{NUM}",
@@ -60,9 +61,15 @@ OPERATORS = [
      "ac": rf'"currentType":"AC","oldPrice":"[^"]*","currentPrice":"{NUM}\s*TL',
      "dc": rf'"currentType":"DC","oldPrice":"[^"]*","currentPrice":"{NUM}\s*TL\s*-\s*{NUM}\s*TL',
      "note": "Seçili lokasyonlarda kampanyalı fiyat uygulanabilir."},
+    # Astor sitesi fiyatı kendi harita servisinden (echargo) yükler; site de bu özeti gösterir.
     {"brand": "ASTOR", "url": "https://astorsarj.com.tr",
-     "ac": rf"AC FİYATLANDIRMA\s*₺\s*{NUM}",
-     "dc": rf"DC FİYATLANDIRMA\s*₺\s*{NUM}"},
+     "api": "https://map-api.echargo.com/api/app/tariff/summary", "kind": "echargo"},
+    {"brand": "K-ŞARJ", "url": "https://ksarj.com/fiyatlandirma/",
+     "ac": rf"AC Soket Tarifesi\s*₺\s*{NUM}",
+     "dc": rf"DC Soket Tarifesi\s*₺\s*{NUM}"},
+    {"brand": "KES", "url": "https://kessarj.com/fiyat-ve-tarifeler",
+     "ac": rf"tüm AC soketler\s*{NUM}\s*TL",
+     "dc": rf"kadar tüm DC soketler\s*{NUM}\s*TL.*?ve üzeri tüm DC Soketler\s*{NUM}\s*TL"},
     {"brand": "AKSA ŞARJ", "url": "https://www.aksasarj.com.tr/ucretler",
      "ac": rf"AC\s*{NUM}\s*-\s*{NUM}\s*TL\s*/\s*kWh",
      "dc": rf"kWh\s*DC\s*{NUM}\s*-\s*{NUM}\s*TL",
@@ -152,6 +159,26 @@ def parse_range(pattern: str | None, text: str) -> dict | None:
     return {"min": values[0], "max": values[-1]}
 
 
+def echargo_summary(api: str, site: str) -> tuple[dict | None, dict | None]:
+    """echargo altyapılı sitelerin fiyat özeti: currentType 1 = AC, 2 = DC (site bunu olduğu gibi gösterir)."""
+    parts = urllib.parse.urlparse(site)
+    req = urllib.request.Request(api, headers={"User-Agent": UA, "X-Requested-With": "XMLHttpRequest",
+                                               "Origin": f"{parts.scheme}://{parts.netloc}", "Referer": site})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        body = json.loads(r.read().decode("utf-8", "ignore"))
+    if body.get("state") != 0:
+        raise ValueError(f"echargo yanıtı: {body.get('message')}")
+    out: dict[int, dict] = {}
+    for band in (body.get("result") or {}).get("bands") or []:
+        energy = band.get("energy") or {}
+        lo, hi = energy.get("min"), energy.get("max")
+        if isinstance(lo, (int, float)) and isinstance(hi, (int, float)) and 3 <= lo <= hi <= 40:
+            out[band.get("currentType")] = {"min": round(lo, 2), "max": round(hi, 2)}
+    if not out:
+        raise ValueError("echargo yanıtında fiyat yok")
+    return out.get(1), out.get(2)
+
+
 def operator_names() -> dict[str, str]:
     """EPDK verisinden marka → işletmeci ünvanı (fiyatı istasyonlara bağlamak için)."""
     rows = json.loads((DATA_DIR / "stations.json").read_text(encoding="utf-8"))["data"]
@@ -179,9 +206,13 @@ def main() -> int:
         try:
             if not robots_allows(op["url"]):
                 raise PermissionError("robots.txt otomatik erişime izin vermiyor")
-            text = page_text(op["url"], raw=op.get("raw", False))
-            entry.update(ac=parse_range(op.get("ac"), text), dc=parse_range(op.get("dc"), text),
-                         checkedAt=today, stale=False)
+            if op.get("kind") == "echargo":
+                ac, dc = echargo_summary(op["api"], op["url"])
+                entry.update(ac=ac, dc=dc, checkedAt=today, stale=False)
+            else:
+                text = page_text(op["url"], raw=op.get("raw", False))
+                entry.update(ac=parse_range(op.get("ac"), text), dc=parse_range(op.get("dc"), text),
+                             checkedAt=today, stale=False)
             print(f"✓ {op['brand']}: AC {entry['ac']} DC {entry['dc']}")
         except Exception as error:  # noqa: BLE001
             failures += 1
